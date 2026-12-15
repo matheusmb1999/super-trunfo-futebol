@@ -129,7 +129,7 @@ def escolher_carta_rodada(batalha: EstadoBatalha, numero_rodada: int, atributo: 
         indice = int(escolha) - 1
         if not batalha.carta_disponivel_jogador(indice):
             console.print(
-                "[yellow]Essa carta já foi usada 4 vezes nesta batalha! Escolha a outra carta![/]"
+                f"[yellow]Essa carta já foi usada {LIMITE_USOS_CARTA} vezes nesta batalha! Escolha a outra carta![/]"
             )
             continue
 
@@ -238,7 +238,7 @@ def main() -> None:
                     console.print("\n[bold green]PARABÉNS! Você conquistou a Tríplice Coroa![/]")
                     break
                 if placar.titulos_maquina >= TITULOS_TRIPLICE_COROA:
-                    console.print("\n[bold red]A máquina conquistou a Tríplice Coroa![/]")
+                    console.print("\n[bold red]O computador conquistou a Tríplice Coroa![/]")
                     break
 
             # Aguarda confirmação para limpar a tela e iniciar a próxima batalha

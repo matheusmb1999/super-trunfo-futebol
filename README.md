@@ -28,7 +28,7 @@ Jogo de cartas estilo **Super Trunfo** no terminal baseado em clubes do futebol 
 
 ## 📜 Regras da Batalha
 
-- **Sorteio**: a cada batalha, 4 clubes distintos são sorteados sem repetição — **2 cartas para você** e **2 cartas para a máquina**.
+- **Sorteio**: a cada batalha, 4 clubes distintos são sorteados sem repetição — **2 cartas para você** e **2 cartas para o computador**.
 - **Revelação**: primeiro é exibida a letra inicial de cada carta sorteada; pressione `Enter` para revelar a ficha completa.
 - **7 Rodadas por batalha**: os atributos são disputados em sequência:
   1. Mundial
@@ -38,9 +38,9 @@ Jogo de cartas estilo **Super Trunfo** no terminal baseado em clubes do futebol 
   5. Estadual
   6. Rebaixamentos *(⚠️ regra invertida: **menor valor vence**)*
   7. Super Poder
-- **Limite de usos por carta**: cada uma das suas 2 cartas pode ser usada no máximo **4 vezes** na mesma batalha, exigindo estratégia para administrar as rodadas.
-- **IA da máquina**: a máquina também respeita o limite de 4 usos por carta, escolhendo sempre a carta disponível mais forte para o atributo da rodada (e sorteando aleatoriamente em caso de empate entre as duas).
-- **Fim da batalha**: após as 7 rodadas, as cartas da máquina são reveladas lado a lado com as suas, o vencedor da batalha ganha **+1 título** e o placar geral é atualizado.
+- **Limite de usos por carta**: cada uma das suas 2 cartas pode ser usada no máximo **4 vezes** na mesma batalha.
+- **IA do computador**: a máquina também respeita o limite de 4 usos por carta, escolhendo sempre a carta disponível mais forte para o atributo da rodada (e sorteando aleatoriamente em caso de empate entre as duas).
+- **Fim da batalha**: após as 7 rodadas, as cartas do computador são reveladas lado a lado com as suas, o vencedor da batalha ganha **+1 título** e o placar geral é atualizado.
 
 ---
 
@@ -114,7 +114,7 @@ Grêmio,1,3,2,5,44,3
 ```text
 super-trunfo-futebol/
 ├── main.py            # Interface no terminal (rich), menus, revelação e loop principal
-├── engine.py          # Regras da batalha, sorteio, limite de usos, IA da máquina e placar
+├── engine.py          # Regras da batalha, sorteio, limite de usos, IA do computador e placar
 ├── models.py          # Dataclasses (Clube, Atributo), constantes, cálculo de Super Poder e exceções
 ├── dados.py           # Leitura e validação essencial da base de clubes em CSV
 ├── clubes.csv         # Base de dados dos clubes e seus títulos

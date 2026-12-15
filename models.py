@@ -11,15 +11,14 @@ TITULOS_TRIPLICE_COROA = 3
 MINIMO_CLUBES = 4
 
 
-# Todas as funções estão com Docstrings
-
 class SairDoJogo(Exception):
     """Exceção personalizada para encerrar o fluxo do jogo quando o jogador decide sair"""
 
 
+# frozen=True torna a instância imutável após a criação
 @dataclass(frozen=True)
 class Atributo:
-    """frozen=True torna a instância imutável após a criação"""
+    """Representa um atributo que será usado na disputa entre cartas"""
 
     chave: str                 # Nome do atributo/property correspondente na classe Clube
     nome_exibicao: str         # Nome formatado para exibir ao jogador
