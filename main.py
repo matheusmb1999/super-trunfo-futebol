@@ -56,7 +56,7 @@ def formatar_ficha_clube(clube: Clube, titulo: str, cor_titulo: str) -> str:
 def escolher_modo_jogo() -> str:
     """Exibe o menu inicial e retorna o modo escolhido ('infinito' ou 'triplice_coroa')"""
     console.print("[bold cyan]SUPER TRUNFO — FUTEBOL BRASILEIRO[/]")
-    console.print("[dim]Digite 0 a qualquer momento para sair do jogo!!![/]\n")
+    console.print("[dim]Digite 0 a qualquer momento para sair do jogo! [/]\n")
     console.print("Escolha o modo de jogo:")
     console.print("  [bold]1[/] - Infinito")
     console.print(
@@ -242,7 +242,7 @@ def main() -> None:
                     break
 
             # Aguarda confirmação para limpar a tela e iniciar a próxima batalha
-            ler_entrada("\n[dim]Pressione Enter para a próxima batalha (ou 0 para sair)![/]")
+            ler_entrada("\n[dim]Pressione Enter para a próxima batalha (ou 0 para sair)! [/]")
             console.clear()
             numero_batalha += 1
 
