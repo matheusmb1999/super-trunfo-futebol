@@ -5,13 +5,13 @@
 # 'dataclasses' cria classes focadas em armazenar dados; gera métodos automaticamente evitando repetição (__init__, __repr__, etc)
 from dataclasses import dataclass
 
-# Constantes de regras da partida #
+# Constantes de regras da partida
 LIMITE_USOS_CARTA = 4
 TITULOS_TRIPLICE_COROA = 3
 MINIMO_CLUBES = 4
 
 
-# Todas as funções estão com Docstrings #
+# Todas as funções estão com Docstrings
 
 class SairDoJogo(Exception):
     """Exceção personalizada para encerrar o fluxo do jogo quando o jogador decide sair"""

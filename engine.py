@@ -106,7 +106,8 @@ class EstadoBatalha:
         if val_jogador == val_maquina:
             return "empate"
 
-        # Define quem venceu
+        # Operador ternário que decide qual comparação será feita dependendo do atributo da rodada
+        # Se jogador_venceu der False, a máquina venceu a rodada
         jogador_venceu = (
             val_jogador < val_maquina
             if atributo.menor_vence
@@ -122,7 +123,7 @@ class EstadoBatalha:
         return "maquina"
 
     def vencedor_batalha(self) -> str:
-        """Determina quem venceu a batalha comparando os pontos acumulados nas rodadas."""
+        """Determina quem venceu a batalha comparando os pontos acumulados nas rodadas"""
         if self.pontos_jogador > self.pontos_maquina:
             return "jogador"
         if self.pontos_maquina > self.pontos_jogador:
@@ -131,7 +132,7 @@ class EstadoBatalha:
 
 
 def sortear_batalha(clubes: list[Clube]) -> EstadoBatalha:
-    """Sorteia 4 clubes distintos (2 para o jogador e 2 para a máquina) e cria uma nova batalha."""
+    """Sorteia 4 clubes distintos (2 para o jogador e 2 para a máquina) e cria uma nova batalha"""
     # random.sample garante 4 clubes diferentes, sem repetição
     sorteados = random.sample(clubes, 4)
     return EstadoBatalha(
